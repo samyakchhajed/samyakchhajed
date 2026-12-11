@@ -34,17 +34,23 @@ Machine Learning - Scikit-learn
 
 ## Projects Done
 
-### [aws-projects](https://github.com/samyakchhajed/aws-projects)
-Hands-on AWS engineering work covering: EC2 · Lambda · ECS/Fargate · Docker · Amazon ECR · Python
-
-### [secure-cloud-storage](https://github.com/samyakchhajed/secure-cloud-storage)
-Serverless secure file storage on AWS — Cognito · Lambda · DynamoDB · S3 · API Gateway · Terraform · GitHub Actions OIDC. Deep dive into keyless CI/CD, IAM/OIDC debugging, and hexagonal architecture. Full engineering journey and known issues documented in-repo.
-
-### [ML-Model-and-Deployment-Comparison](https://github.com/samyakchhajed/ML-Model-and-Deployment-Comparison)
-Serverless ML benchmarking platform on AWS — Lambda · API Gateway · DynamoDB · S3 · SageMaker · Terraform · GitHub Actions OIDC. Compares a user-supplied scikit-learn model across serving paths. The Lambda path was benchmarked end to end; SageMaker Serverless and Autopilot were built but blocked by new-account limits. Deployment log and limitations documented in-repo.
+### [resource-lifecycle-manager](https://github.com/samyakchhajed/resource-lifecycle-manager)
+**December 2026**
+AWS resource lifecycle automation in Mumbai — Python · Lambda · Resource Explorer · EventBridge · DynamoDB · SNS · CloudWatch · Terraform · AWS CLI. Discovers AWS resources in ap-south-1, reports expiry findings, and enforces reversible EC2 stops and ECS scale-to-zero after an SNS warning and one-hour grace period. Tested with disposable resources: the EC2 instance stopped and the ECS service scaled to zero. Deployed locally with Terraform; no GitHub Actions.
 
 ### [football-life-simulation](https://github.com/samyakchhajed/football-life-simulation)
+**September - October 2026**
 Football career simulation on AWS — Python · FastAPI · Lambda · S3 · DynamoDB · EKS · Docker · ECR · Terraform · GitHub Actions OIDC. A deterministic simulation engine behind a stateless Lambda API with a static S3 frontend, plus a Kubernetes (EKS) batch pipeline that pre-generates simulated worlds. The EKS batch generated 2 worlds. The four-layer Terraform setup and 18 deployment failures are documented in-repo.
 
-### [resource-lifecycle-manager](https://github.com/samyakchhajed/resource-lifecycle-manager)
-AWS resource lifecycle automation in Mumbai — Python · Lambda · Resource Explorer · EventBridge · DynamoDB · SNS · CloudWatch · Terraform · AWS CLI. Discovers AWS resources in ap-south-1, reports expiry findings, and enforces reversible EC2 stops and ECS scale-to-zero after an SNS warning and one-hour grace period. Tested with disposable resources: the EC2 instance stopped and the ECS service scaled to zero. Deployed locally with Terraform; no GitHub Actions.
+
+### [ML-Model-and-Deployment-Comparison](https://github.com/samyakchhajed/ML-Model-and-Deployment-Comparison)
+**August - September 2026**
+Serverless ML benchmarking platform on AWS — Lambda · API Gateway · DynamoDB · S3 · SageMaker · Terraform · GitHub Actions OIDC. Compares a user-supplied scikit-learn model across serving paths. The Lambda path was benchmarked end to end; SageMaker Serverless and Autopilot were built but blocked by new-account limits. Deployment log and limitations documented in-repo.
+
+### [secure-cloud-storage](https://github.com/samyakchhajed/secure-cloud-storage)
+**August - September 2026**
+Serverless secure file storage on AWS — Cognito · Lambda · DynamoDB · S3 · API Gateway · Terraform · GitHub Actions OIDC. Deep dive into keyless CI/CD, IAM/OIDC debugging, and hexagonal architecture. Full engineering journey and known issues documented in-repo.
+
+### [aws-projects](https://github.com/samyakchhajed/aws-projects)
+**December 2025 – January 2026**
+Hands-on AWS engineering work covering: EC2 · Lambda · ECS/Fargate · Docker · Amazon ECR · Python
