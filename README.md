@@ -32,7 +32,7 @@ Observability & Monitoring - Prometheus & Grafana <br>
 Programming Language - Python <br>
 Artificial Intelligence and Machine Learning <br>
 
-## Projects Done
+## Projects according to repo names
 
 ### [fls-dr](https://github.com/samyakchhajed/fls-dr)  <br>
 **December 2026** <br>
