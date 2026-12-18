@@ -30,14 +30,12 @@ CI/CD - GitHub Actions <br>
 Containerization - Docker & Kubernetes <br>
 Observability & Monitoring - Prometheus & Grafana <br>
 Programming Language - Python <br>
-Machine Learning <br>
+Artificial Intelligence and Machine Learning <br>
 
 ## Projects Done
 
-### [fls-worldgen-local](https://github.com/samyakchhajed/fls-worldgen-local)  <br>
+### [fls-dr](https://github.com/samyakchhajed/fls-dr)  <br>
 **December 2026** <br>
-Local Kubernetes batch-job reliability platform — Python 3.15 · Docker · kind · Helm · Redis Streams · Postgres · Prometheus · Grafana.  <br>
-Runs 100-season football world simulations as queued batch jobs on a local kind cluster using a Postgres transactional outbox, Redis Streams consumer groups, and atomic output writes. Includes a self-contained Helm chart, Grafana SLI dashboard, Prometheus symptom alerts, and a seeded game-day fault-injection runner. Deployed locally with kind and Helm; no cloud services or GPU.
 
 ### [resource-lifecycle-manager](https://github.com/samyakchhajed/resource-lifecycle-manager)  <br>
 **December 2026** <br>
